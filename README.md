@@ -1,53 +1,91 @@
-# Hi 👋, I'm Iqra Shahzadi  
+# Hi, I'm Iqra Shahzadi 👋
 
-🎓 BSIT Student | 💻 Frontend Web Developer in Progress | 🚀 Git & GitHub Learner  
-
----
-
-## 👩‍💻 About Me  
-I am a passionate BSIT student learning Frontend Web Development.  
-My goal is to build a strong foundation in web technologies and grow step-by-step as a developer.  
-I love exploring new tools, practicing coding, and documenting my learning journey through projects and assignments.  
+**BSIT Final Year | Full Stack Developer | AI & Data Enthusiast | Multan, Pakistan**
 
 ---
 
-## 🛠️ Skills & Tools  
-### 💻 Technologies  
-- HTML5  
-- CSS3  
+## About Me
 
-### ⚙️ Tools  
-- Git & GitHub  
-- VS Code  
-- Emmet  
+I'm a final-year Bachelor of Science in Information Technology student at **Women University Multan** (CGPA: 3.47), with hands-on experience across full-stack web development, AI-powered data analysis, prompt engineering, and project management through **10+ international internships**.
+
+Currently building an **AI-Based Environmental Risk Detection System** as my Final Year Project — applying machine learning to real-world environmental challenges.
+
+I earn while I learn. Star Performer in 4 Excelerate programs. Always shipping.
 
 ---
 
-## 🎯 Current Focus  
-- Mastering CSS (Layout, Box Model, Flexbox, Styling)  
-- Improving HTML structure and best practices  
-- Using Git & GitHub professionally  
-- Writing clean and readable code  
+## Tech Stack
+
+**Frontend**
+HTML5 · CSS3 · JavaScript (ES6+) · React.js · Responsive Design · Bootstrap
+
+**Backend & APIs**
+Node.js · Express.js · RESTful API Design · MongoDB · MySQL
+
+**AI & Data**
+Python · Prompt Engineering · AI-Assisted Data Analysis · Data Visualization
+
+**Tools**
+Git & GitHub · VS Code · Chrome DevTools · ClickUp · Google Workspace · Canva
 
 ---
 
-## 📈 Learning Journey  
-I regularly practice and document what I learn to improve my skills consistently.  
+## Featured Projects
+
+### AI-Based Environmental Risk Detection System *(Final Year Project — Ongoing)*
+Machine learning system for real-time environmental risk detection and classification. Built with Python and ML frameworks.
+
+
+### LIMS – Laboratory Information Management System *(Team Lead)*
+Led a team to design and deliver a complete lab management system with role-based access, sample tracking, result entry, and reporting dashboard.
+
+### Patient LMS – Record Management System *(In Progress)*
+Modular patient record management platform with React.js dashboards and planned API integration.
 
 ---
 
-## 🌱 Future Goals  
-- Become a skilled Frontend Developer  
-- Learn JavaScript and modern frameworks  
-- Build real-world projects  
-- Contribute to open-source  
+## Internship Experience
+
+| Program | Platform | Recognition |
+|---|---|---|
+| Full Stack Development | Code Alpha | ✅ Completed |
+| Prompt Engineering Research & Integration | Excelerate | ⭐ Star Performer |
+| AI Powered Data Analysis | Excelerate | ⭐ Star Performer |
+| AI in Storytelling & Digital Media | Excelerate | ⭐ Star Performer |
+| Data Visualization Associate | Excelerate | ⭐ Star Performer |
+| Project Management Associate | Excelerate | ✅ Completed |
+| Digital Marketing Early | Excelerate | ✅ Completed |
+| Business Development | Excelerate | 🔄 Ongoing |
+| Mobile App Development with Flutter | Excelerate | 🔄 Ongoing |
+| Director's Lens: AI Storytelling Workshop | Excelerate | ✅ Completed |
 
 ---
 
-## 📬 Connect With Me  
-- GitHub: https://github.com/iqraiqrashahzadi355-a11y  
-- LinkedIn: https://www.linkedin.com/in/iqra-shahzadi-haji/
+## Certifications
+
+- **Meta** — Frontend Developer Specialization · Backend Developer Specialization · Android Developer
+- **Microsoft** — AI & ML Engineering Professional Certificate
+- **Google** — Project Management · UI/UX Design · Cybersecurity
+- **IBM** — Data Science · Machine Learning with Python · Generative AI · Cloud Computing
+- **AWS** — Deploy Web Apps on the Cloud (JavaScript + React)
+- **NYU** — Cybersecurity
+- **Scrimba** — AI for Web Developers · Generative AI for Web Development
 
 ---
 
-✨ *Learning every day. Building every day. Growing as a developer.*
+## Education
+
+**BS Information Technology** — Women University Multan
+`2023 – 2027` · 7th Semester · CGPA: 3.47
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-iqra--shahzadi--haji-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/iqra-shahzadi-haji/)
+[![GitHub](https://img.shields.io/badge/GitHub-iqraiqrashahzadi355--a11y-black?style=flat&logo=github)](https://github.com/iqraiqrashahzadi355-a11y)
+📧 iqraiqrashahzadi355@gmail.com · 📍 Multan, Punjab, Pakistan
+
+---
+
+*Building real things. Learning every day. Shipping consistently.*
